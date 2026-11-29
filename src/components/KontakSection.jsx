@@ -213,7 +213,12 @@ export default function KontakSection() {
               Isi data singkat. Kami hubungi Anda secepatnya.
             </p>
 
-            <form className="space-y-4" onSubmit={handleSubmit}>
+            <form
+              className="space-y-4"
+              onSubmit={handleSubmit}
+              toolname="formulir_pendaftaran_bimbel_mumtaz"
+              tooldescription="Formulir pendaftaran bimbingan belajar privat guru datang ke rumah Bimbel Mumtaz Sampit"
+            >
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
                   <label className="form-label block font-bold text-[#0B1F3B] mb-2" htmlFor="parentName">
@@ -222,6 +227,8 @@ export default function KontakSection() {
                   <input
                     className="form-field"
                     id="parentName"
+                    name="parentName"
+                    toolparamdescription="Nama lengkap orang tua atau wali siswa"
                     placeholder="Contoh: Ibu Ristina"
                     required
                     type="text"
@@ -236,6 +243,8 @@ export default function KontakSection() {
                   <input
                     className="form-field"
                     id="homeAddress"
+                    name="homeAddress"
+                    toolparamdescription="Alamat rumah tempat guru privat datang mengajar di Sampit"
                     placeholder="Contoh: Jl. H. Ikap 1 No. 43"
                     required
                     type="text"
@@ -253,6 +262,23 @@ export default function KontakSection() {
                 >
                   Program
                 </label>
+                <select
+                  className="sr-only"
+                  id="educationLevelSelect"
+                  name="educationLevel"
+                  aria-label="Pilih program bimbingan belajar"
+                  toolparamdescription="Jenjang program les privat (tk, sd, smp, sma, atau mengaji)"
+                  tabIndex={-1}
+                  value={educationLevel}
+                  onChange={(e) => setEducationLevel(e.target.value)}
+                >
+                  <option value="">Pilih program</option>
+                  {PROGRAM_OPTIONS.map((opt) => (
+                    <option key={opt.value} value={opt.value}>
+                      {opt.label}
+                    </option>
+                  ))}
+                </select>
                 <div
                   ref={dropdownRef}
                   className={`custom-select ${dropdownOpen ? 'is-open' : ''}`}
@@ -337,6 +363,8 @@ export default function KontakSection() {
                 <input
                   className="form-field"
                   id="messageNotes"
+                  name="messageNotes"
+                  toolparamdescription="Daftar mata pelajaran yang ingin dipelajari (misal: Matematika, Bahasa Inggris, Mengaji)"
                   placeholder="Contoh: Matematika, Bahasa Inggris"
                   required
                   type="text"
