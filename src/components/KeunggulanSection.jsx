@@ -8,7 +8,7 @@ export default function KeunggulanSection() {
           <div className="reveal-left md-col-span-5 lg:col-span-5 flex">
             <div className="photo-frame keunggulan-photo-frame rounded-[32px] w-full">
 <img
-  src="/assets/images/foto4.jpeg"
+  src={`${import.meta.env.BASE_URL}assets/images/foto4.jpeg`}
   alt="Siswa berdiskusi dan belajar bersama"
   width="640"
   height="800"
@@ -20,7 +20,7 @@ export default function KeunggulanSection() {
 
           <div className="reveal-right md-col-span-7 lg:col-span-7 flex flex-col justify-center">
             <h2 className="section-heading-h2">
-              Kenapa memilih Bimbel Mumtaz
+              Kenapa memilih Bimbel Mumtaz?
             </h2>
 
             <div className="mt-7 space-y-4">

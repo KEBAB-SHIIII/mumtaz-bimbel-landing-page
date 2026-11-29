@@ -33,7 +33,7 @@ export default function HeroSection() {
             </h1>
 
             <p className="hero-subtitle-text hero-item delay-150 text-[#475569] mt-6 leading-relaxed">
-              Layanan bimbingan belajar privat dan online terpercaya di Sampit. Dengan sistem guru datang langsung ke rumah <span className="whitespace-nowrap">(1-on-1)</span>, kami mendampingi siswa dari PAUD sampai SMA secara personal, ramah, dan terarah, mencakup peningkatan prestasi akademik hingga mengaji dengan metode yang menyenangkan.
+              Layanan bimbingan belajar privat dan online terpercaya di Sampit. Dengan sistem guru datang langsung ke rumah <span className="whitespace-nowrap">(1-on-1)</span>, kami mendampingi siswa dari PAUD sampai SMA secara personal, ramah, dan terarah. Kami mendukung peningkatan prestasi akademik hingga kemampuan mengaji dengan metode yang menyenangkan.
             </p>
 
             <div className="hero-item delay-250 flex flex-wrap items-center gap-4 mt-9">

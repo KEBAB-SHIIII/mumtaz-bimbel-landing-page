@@ -10,6 +10,16 @@
   --border-subtle: #DBEAFE;
 }
 
+::selection {
+  background-color: #2563EB;
+  color: #FFFFFF;
+}
+
+::-moz-selection {
+  background-color: #2563EB;
+  color: #FFFFFF;
+}
+
 html {
   font-size: 80%;
   scroll-behavior: smooth;

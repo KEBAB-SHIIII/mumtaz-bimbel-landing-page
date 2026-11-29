@@ -2204,12 +2204,13 @@
 }
 
 .testi-quote-icon {
-  width: 24px !important;
-  height: 24px !important;
-  max-width: 24px !important;
-  max-height: 24px !important;
+  width: 26px !important;
+  height: 26px !important;
+  max-width: 26px !important;
+  max-height: 26px !important;
   display: block;
   flex-shrink: 0;
+  margin-bottom: 1.125rem !important;
 }
 
 .testi-quote-icon-sm {
@@ -2219,5 +2220,6 @@
   max-height: 18px !important;
   display: block;
   flex-shrink: 0;
+  margin-bottom: 0.625rem !important;
 }
 

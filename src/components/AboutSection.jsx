@@ -12,19 +12,20 @@ export default function AboutSection() {
               <div className="col-span-3">
                 <div className="about-collage-main photo-frame aspect-[3/4] rounded-3xl about-collage-card">
                   <img
-  src="/assets/images/foto_01"
-  alt="Siswa belajar bersama tutor privat di rumah"
-  width="600"
-  height="800"
-  decoding="async"
-  loading="lazy"
-/>
+                    src={`${import.meta.env.BASE_URL}assets/images/foto6.jpeg`}
+                    alt="Siswa Bimbel Mumtaz berprestasi bersama tutor"
+                    width="600"
+                    height="800"
+                    style={{ objectPosition: 'center 30%' }}
+                    decoding="async"
+                    loading="lazy"
+                  />
                 </div>
               </div>
               <div className="about-collage-stack col-span-2 flex flex-col gap-3 sm:gap-4 pt-8">
                 <div className="reveal-left delay-150 photo-frame aspect-square rounded-3xl about-collage-card">
                   <img
-                     src="/assets/images/foto6.jpeg"
+                    src={`${import.meta.env.BASE_URL}assets/images/foto_01`}
                     alt="Siswa belajar dengan tutor privat"
                     width="400"
                     height="400"
@@ -34,7 +35,7 @@ export default function AboutSection() {
                 </div>
                 <div className="reveal-left delay-300 photo-frame aspect-square rounded-3xl about-collage-card">
                   <img
-                     src="/assets/images/foto8.jpg"
+                    src={`${import.meta.env.BASE_URL}assets/images/foto8.jpg`}
                     alt="Siswa mengerjakan latihan soal bimbingan belajar"
                     width="400"
                     height="400"
@@ -59,7 +60,7 @@ export default function AboutSection() {
                   className="section-subtitle-p mt-5"
                   style={{ textAlign: 'justify' }}
                 >
-                  Mumtaz Bimbel Sampit adalah lembaga bimbingan belajar terpercaya di Sampit yang berkomitmen menghadirkan pendidikan berkualitas. Kami mendampingi siswa dari tingkat PAUD, TK hingga SMA melalui sistem privat <span className="font-semibold text-[#0B1F3B]">1-on-1 (guru datang langsung ke rumah)</span> untuk meningkatkan prestasi akademik sekaligus membimbing kegiatan mengaji dengan pendekatan yang ramah dan terarah.
+                  Bimbel Mumtaz Sampit adalah lembaga bimbingan belajar terpercaya di Sampit yang berkomitmen menghadirkan pendidikan berkualitas. Kami mendampingi siswa dari tingkat PAUD, TK hingga SMA melalui sistem privat <span className="font-semibold text-[#0B1F3B]">1-on-1 (guru datang langsung ke rumah)</span> untuk meningkatkan prestasi akademik sekaligus membimbing kegiatan mengaji dengan pendekatan yang ramah dan terarah.
                 </p>
               </div>
             </div>

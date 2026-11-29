@@ -31,45 +31,45 @@ export const TESTIMONIALS_DATA = [
   },
   {
     id: 5,
-    name: 'Orang tua Syifa dan Athifa',
-    level: 'Kelas 9 & 5 • SMPIT dan SDIT Arafah Sampit',
-    quote:
-      'Alhamdulillah, Syifa katanya sangat puas dan ngerti kalo les dengan pian, kalo Athifa juga katanya enak tutor nya, terima kasih banyak bu',
-  },
-  {
-    id: 6,
     name: 'Orang Tua Azzura',
     level: 'Kelas 4 • SDN 7 Ketapang Sampit',
     quote:
       'Alhamdulillah mba, azzura suka gurunya ramah dan sabar',
   },
   {
-    id: 7,
+    id: 6,
     name: 'Mba Adelia',
     level: 'Kelas Umum • Murid Mengaji Bimbel Mumtaz Sampit',
     quote:
       'Alhamdulillah aman aja mba, cara ngajarnya langsung praktek dan langsung diuji jadi ngebuat kita lebih cepet progress belajarnya. Penyampaian nya juga enak dan jelas dan waktu belajarnya lebih lama jadi tidak terburu-buru mengajarnya 🙏🏻',
   },
   {
-    id: 8,
+    id: 7,
     name: 'Orang Tua Hayfa',
     level: 'Kelas 4 • SDIT Arafah Sampit',
     quote:
-      'Alhamdulillah belajar di Mumtaz Bimbel menyenangkan.. anak saya sekarang bisa memahami pelajaran terutama Matematika dan IPAS selain itu waktu les lebih fleksibel menyesuaikan jadwal anak.. Tutor Alhamdulillah juga ramah dan sabar 🤭',
+      'Alhamdulillah belajar di Bimbel Mumtaz menyenangkan.. anak saya sekarang bisa memahami pelajaran terutama Matematika dan IPAS selain itu waktu les lebih fleksibel menyesuaikan jadwal anak.. Tutor Alhamdulillah juga ramah dan sabar 🤭',
   },
   {
-    id: 9,
+    id: 8,
     name: 'Orang tua Faza',
     level: 'Kelas 4 • SDN 3 Mentawa Baru Hulu Sampit',
     quote:
       'Alhamdulillah Faza nya cocok sama mba Elin mba, ramah orang nya 🤩',
   },
   {
-    id: 10,
+    id: 9,
     name: 'Orang Tua Ziyad',
     level: 'TK B • TKIT Arafah Sampit',
     quote:
       'Alhamdulillah aman aja kak.. senang dede ngaji nya..',
+  },
+  {
+    id: 10,
+    name: 'Orang tua Syifa dan Athifa',
+    level: 'Kelas 9 & 5 • SMPIT dan SDIT Arafah Sampit',
+    quote:
+      'Alhamdulillah, Syifa katanya sangat puas dan ngerti kalo les dengan pian, kalo Athifa juga katanya enak tutor nya, terima kasih banyak bu',
   },
   {
     id: 11,
@@ -104,10 +104,10 @@ function FadedTestimoniCard({ item, onSelect, ariaLabel }) {
     >
       <div>
         <svg
-          width="20"
-          height="20"
-          className="testi-quote-icon-sm mb-2 shrink-0"
-          style={{ width: '20px', height: '20px', fill: '#94A3B8' }}
+          width="18"
+          height="18"
+          className="testi-quote-icon-sm shrink-0"
+          style={{ width: '18px', height: '18px', fill: '#94A3B8', marginBottom: '0.625rem' }}
           viewBox="0 0 24 24"
           aria-hidden="true"
         >
@@ -141,15 +141,16 @@ function ActiveTestimoniCard({ item }) {
       <div className="relative z-10">
         {/* Ikon Kutipan Berwarna Biru Mumtaz */}
         <svg
-          width="32"
-          height="32"
-          className="testi-quote-icon mb-3.5 shrink-0"
+          width="26"
+          height="26"
+          className="testi-quote-icon shrink-0"
           style={{
-            width: '32px',
-            height: '32px',
-            maxWidth: '32px',
-            maxHeight: '32px',
+            width: '26px',
+            height: '26px',
+            maxWidth: '26px',
+            maxHeight: '26px',
             fill: '#2563EB',
+            marginBottom: '1.125rem',
           }}
           viewBox="0 0 24 24"
           aria-hidden="true"
@@ -160,7 +161,7 @@ function ActiveTestimoniCard({ item }) {
         {/* Teks Ulasan Profesional */}
         <blockquote
           className="text-[15px] sm:text-[16.5px] leading-relaxed font-medium text-[#0B1F3B]"
-          style={{ color: '#0B1F3B' }}
+          style={{ color: '#0B1F3B', lineHeight: '1.75' }}
         >
           &ldquo;{item.quote}&rdquo;
         </blockquote>
