@@ -12,13 +12,13 @@ export default function AboutSection() {
               <div className="col-span-3">
                 <div className="about-collage-main photo-frame aspect-[3/4] rounded-3xl about-collage-card">
                   <img
-                    src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=600&h=800&q=75"
-                    alt="Siswa belajar bersama tutor privat di rumah"
-                    width="600"
-                    height="800"
-                    decoding="async"
-                    loading="lazy"
-                  />
+  src="/assets/images/foto_02"
+  alt="Siswa belajar bersama tutor privat di rumah"
+  width="600"
+  height="800"
+  decoding="async"
+  loading="lazy"
+/>
                 </div>
               </div>
               <div className="about-collage-stack col-span-2 flex flex-col gap-3 sm:gap-4 pt-8">
