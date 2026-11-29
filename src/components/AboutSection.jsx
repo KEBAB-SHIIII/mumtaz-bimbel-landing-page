@@ -12,7 +12,7 @@ export default function AboutSection() {
               <div className="col-span-3">
                 <div className="about-collage-main photo-frame aspect-[3/4] rounded-3xl about-collage-card">
                   <img
-  src="/assets/images/foto4.jpeg"
+  src="/assets/images/foto_01"
   alt="Siswa belajar bersama tutor privat di rumah"
   width="600"
   height="800"
