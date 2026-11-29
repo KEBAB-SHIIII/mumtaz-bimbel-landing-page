@@ -34,7 +34,7 @@ export default function AboutSection() {
                 </div>
                 <div className="reveal-left delay-300 photo-frame aspect-square rounded-3xl about-collage-card">
                   <img
-                     src="/assets/images/foto3.jpeg"
+                     src="/assets/images/foto8.jpg"
                     alt="Siswa mengerjakan latihan soal bimbingan belajar"
                     width="400"
                     height="400"
