@@ -12,19 +12,19 @@ export default function AboutSection() {
               <div className="col-span-3">
                 <div className="about-collage-main photo-frame aspect-[3/4] rounded-3xl about-collage-card">
                   <img
-                    src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=600&h=800&q=75"
-                    alt="Siswa belajar bersama tutor privat di rumah"
-                    width="600"
-                    height="800"
-                    decoding="async"
-                    loading="lazy"
-                  />
+  src="/assets/images/foto_01"
+  alt="Siswa belajar bersama tutor privat di rumah"
+  width="600"
+  height="800"
+  decoding="async"
+  loading="lazy"
+/>
                 </div>
               </div>
               <div className="about-collage-stack col-span-2 flex flex-col gap-3 sm:gap-4 pt-8">
                 <div className="reveal-left delay-150 photo-frame aspect-square rounded-3xl about-collage-card">
                   <img
-                    src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=400&h=400&q=75"
+                     src="/assets/images/foto6.jpeg"
                     alt="Siswa belajar dengan tutor privat"
                     width="400"
                     height="400"
@@ -34,7 +34,7 @@ export default function AboutSection() {
                 </div>
                 <div className="reveal-left delay-300 photo-frame aspect-square rounded-3xl about-collage-card">
                   <img
-                    src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=400&h=400&q=75"
+                     src="/assets/images/foto8.jpg"
                     alt="Siswa mengerjakan latihan soal bimbingan belajar"
                     width="400"
                     height="400"

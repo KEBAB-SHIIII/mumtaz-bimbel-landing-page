@@ -7,14 +7,14 @@ export default function KeunggulanSection() {
         <div className="tablet-12col-grid grid grid-cols-1 lg:grid-cols-12 gap-10 md:gap-8 lg:gap-14 items-stretch">
           <div className="reveal-left md-col-span-5 lg:col-span-5 flex">
             <div className="photo-frame keunggulan-photo-frame rounded-[32px] w-full">
-              <img
-                src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=640&h=800&q=75"
-                alt="Siswa berdiskusi dan belajar bersama"
-                width="640"
-                height="800"
-                decoding="async"
-                loading="lazy"
-              />
+<img
+  src="/assets/images/foto4.jpeg"
+  alt="Siswa berdiskusi dan belajar bersama"
+  width="640"
+  height="800"
+  decoding="async"
+  loading="lazy"
+/>
             </div>
           </div>
 
