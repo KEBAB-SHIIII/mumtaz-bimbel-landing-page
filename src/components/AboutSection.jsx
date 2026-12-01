@@ -10,18 +10,20 @@ export default function AboutSection() {
             {/* Sisi Kiri: Kolase 3 Foto Siswa & Tutor */}
             <div className="reveal-left md-col-span-5 lg:col-span-5 grid grid-cols-5 gap-3 sm:gap-4">
               <div className="col-span-3">
-                <div className="about-collage-main photo-frame aspect-[3/4] rounded-3xl about-collage-card">
-                  <img
-                    src={`${import.meta.env.BASE_URL}assets/images/foto6.jpeg`}
-                    alt="Siswa Bimbel Mumtaz berprestasi bersama tutor"
-                    width="600"
-                    height="800"
-                    style={{ objectPosition: 'center 30%' }}
-                    decoding="async"
-                    loading="lazy"
-                  />
-                </div>
-              </div>
+                <div className="col-span-3">
+  <div className="about-collage-main photo-frame aspect-[3/4] rounded-3xl about-collage-card overflow-hidden">
+    <img
+      src={`${import.meta.env.BASE_URL}assets/images/foto6.jpeg`}
+      alt="Siswa Bimbel Mumtaz berprestasi bersama tutor"
+      width="600"
+      height="800"
+      className="w-full h-full object-cover scale-125"
+      style={{ objectPosition: 'center 55%' }}
+      decoding="async"
+      loading="lazy"
+    />
+  </div>
+</div>
               <div className="about-collage-stack col-span-2 flex flex-col gap-3 sm:gap-4 pt-8">
                 <div className="reveal-left delay-150 photo-frame aspect-square rounded-3xl about-collage-card">
                   <img
