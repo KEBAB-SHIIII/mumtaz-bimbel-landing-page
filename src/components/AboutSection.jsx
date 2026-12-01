@@ -131,7 +131,7 @@ export default function AboutSection() {
                 </div>
                 <div className="about-visi-image-card group">
                   <img
-                    src={`${import.meta.env.BASE_URL}assets/images/foto10.jpg`}
+                    src={`${import.meta.env.BASE_URL}assets/images/foto12.jpg`}
                     alt="Pendampingan belajar siswa secara interaktif"
                     width="450"
                     height="600"
