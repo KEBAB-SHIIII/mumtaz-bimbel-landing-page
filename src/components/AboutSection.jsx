@@ -17,7 +17,7 @@ export default function AboutSection() {
       alt="Siswa Bimbel Mumtaz berprestasi bersama tutor"
       width="600"
       height="800"
-      className="w-full h-full object-cover scale-125"
+      className="w-full h-full object-cover scale-150"
       style={{ objectPosition: 'center 55%' }}
       decoding="async"
       loading="lazy"
