@@ -120,7 +120,7 @@ export default function AboutSection() {
               <div className="about-visi-portrait-pair md-order-2 order-1 lg:order-2">
                 <div className="about-visi-image-card group">
                   <img
-                    src={`${import.meta.env.BASE_URL}assets/images/foto5.jpeg`}
+                    src={`${import.meta.env.BASE_URL}assets/images/foto3.jpg`}
                     alt="Suasana belajar bimbingan Mumtaz"
                     width="450"
                     height="600"
