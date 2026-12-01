@@ -17,7 +17,7 @@ const GALLERY_PHOTOS = [
     alt: 'Diskusi soal latihan',
     caption: 'Diskusi soal',
     slotClass: 'gallery-slot-land-top',
-    objectPosition: 'center 20%',
+    objectPosition: 'center 25%',
     width: 1200,
     height: 900,
   },
