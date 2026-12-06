@@ -12,11 +12,11 @@ const BACKGROUND_IMAGE_ASSETS = [
   'assets/images/icon-sma.png',
   'assets/images/icon-mengaji.png',
   'assets/images/foto4.webp',
-  'assets/images/Belajar_Fokus.webp',
+  'assets/images/galeri_pendampingan.webp',
   'assets/images/belajarfokus.webp',
   'assets/images/mengerjakansoal.webp',
   'assets/images/foto_mengaji.webp',
-  'assets/images/belajar_fokus.webp',
+  'assets/images/galeri_belajar_fokus.webp',
 ];
 
 function prefetchImagesInBackground() {

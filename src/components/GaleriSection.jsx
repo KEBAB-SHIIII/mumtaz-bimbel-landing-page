@@ -4,7 +4,7 @@ const BASE = import.meta.env.BASE_URL;
 
 const GALLERY_PHOTOS = [
   {
-    src: `${BASE}assets/images/Belajar_Fokus.webp`,
+    src: `${BASE}assets/images/galeri_pendampingan.webp`,
     alt: 'Pendampingan belajar anak di rumah',
     caption: 'Pendampingan telaten',
     slotClass: 'gallery-slot-hero',
@@ -40,7 +40,7 @@ const GALLERY_PHOTOS = [
     height: 1200,
   },
   {
-    src: `${BASE}assets/images/belajar_fokus.webp`,
+    src: `${BASE}assets/images/galeri_belajar_fokus.webp`,
     alt: 'Belajar fokus bersama tutor',
     caption: 'Belajar fokus',
     slotClass: 'gallery-slot-fokus',
