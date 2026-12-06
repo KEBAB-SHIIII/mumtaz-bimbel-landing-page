@@ -8,7 +8,7 @@ export default function KeunggulanSection() {
           <div className="reveal-left md-col-span-5 lg:col-span-5 flex">
             <div className="photo-frame keunggulan-photo-frame rounded-[32px] w-full">
 <img
-  src={`${import.meta.env.BASE_URL}assets/images/foto4.jpeg`}
+  src={`${import.meta.env.BASE_URL}assets/images/foto4.webp`}
   alt="Siswa berdiskusi dan belajar bersama"
   width="640"
   height="800"

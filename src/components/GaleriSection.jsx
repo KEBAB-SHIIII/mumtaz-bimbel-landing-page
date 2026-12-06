@@ -4,7 +4,7 @@ const BASE = import.meta.env.BASE_URL;
 
 const GALLERY_PHOTOS = [
   {
-    src: `${BASE}assets/images/Belajar_Fokus.jpeg`,
+    src: `${BASE}assets/images/Belajar_Fokus.webp`,
     alt: 'Pendampingan belajar anak di rumah',
     caption: 'Pendampingan telaten',
     slotClass: 'gallery-slot-hero',
@@ -13,7 +13,7 @@ const GALLERY_PHOTOS = [
     height: 1200,
   },
   {
-    src: `${BASE}assets/images/belajarfokus.jpg`,
+    src: `${BASE}assets/images/belajarfokus.webp`,
     alt: 'Diskusi soal latihan',
     caption: 'Diskusi soal',
     slotClass: 'gallery-slot-land-top',
@@ -22,7 +22,7 @@ const GALLERY_PHOTOS = [
     height: 900,
   },
   {
-    src: `${BASE}assets/images/mengerjakansoal.jpeg`,
+    src: `${BASE}assets/images/mengerjakansoal.webp`,
     alt: 'Latihan soal terarah',
     caption: 'Latihan soal',
     slotClass: 'gallery-slot-land-bottom',
@@ -31,7 +31,7 @@ const GALLERY_PHOTOS = [
     height: 1200,
   },
   {
-    src: `${BASE}assets/images/foto_mengaji.jpeg`,
+    src: `${BASE}assets/images/foto_mengaji.webp`,
     alt: 'Bimbingan mengaji',
     caption: 'Bimbingan mengaji',
     slotClass: 'gallery-slot-mengaji',
@@ -40,7 +40,7 @@ const GALLERY_PHOTOS = [
     height: 1200,
   },
   {
-    src: `${BASE}assets/images/belajar_fokus.jpg`,
+    src: `${BASE}assets/images/belajar_fokus.webp`,
     alt: 'Belajar fokus bersama tutor',
     caption: 'Belajar fokus',
     slotClass: 'gallery-slot-fokus',

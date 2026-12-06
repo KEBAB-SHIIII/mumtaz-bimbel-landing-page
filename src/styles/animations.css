@@ -90,7 +90,7 @@
 }
 
 .hero-gradient-text {
-  background: linear-gradient(90deg, #1D4ED8 0%, #2563EB 35%, #0284C7 68%, #2563EB 100%);
+  background: linear-gradient(90deg, #1D4ED8 0%, #2563EB 35%, #0369A1 68%, #2563EB 100%);
   background-size: 220% auto;
   -webkit-background-clip: text;
   background-clip: text;

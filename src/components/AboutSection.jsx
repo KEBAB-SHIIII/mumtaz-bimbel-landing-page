@@ -12,7 +12,7 @@ export default function AboutSection() {
               <div className="col-span-3">
                 <div className="about-collage-main photo-frame aspect-[3/4] rounded-3xl about-collage-card overflow-hidden">
                   <img
-                    src={`${import.meta.env.BASE_URL}assets/images/foto6.jpeg`}
+                    src={`${import.meta.env.BASE_URL}assets/images/foto6.webp`}
                     alt="Siswa Bimbel Mumtaz berprestasi bersama tutor"
                     width="600"
                     height="800"
@@ -26,7 +26,7 @@ export default function AboutSection() {
               <div className="about-collage-stack col-span-2 flex flex-col gap-3 sm:gap-4 pt-8">
                 <div className="reveal-left delay-150 photo-frame aspect-square rounded-3xl about-collage-card">
                   <img
-                    src={`${import.meta.env.BASE_URL}assets/images/foto_01`}
+                    src={`${import.meta.env.BASE_URL}assets/images/foto_01.webp`}
                     alt="Siswa belajar dengan tutor privat"
                     width="400"
                     height="400"
@@ -36,7 +36,7 @@ export default function AboutSection() {
                 </div>
                 <div className="reveal-left delay-300 photo-frame aspect-square rounded-3xl about-collage-card">
                   <img
-                    src={`${import.meta.env.BASE_URL}assets/images/foto8.jpg`}
+                    src={`${import.meta.env.BASE_URL}assets/images/foto8.webp`}
                     alt="Siswa mengerjakan latihan soal bimbingan belajar"
                     width="400"
                     height="400"
@@ -121,7 +121,7 @@ export default function AboutSection() {
               <div className="about-visi-portrait-pair md-order-2 order-1 lg:order-2">
                 <div className="about-visi-image-card group">
                   <img
-                    src={`${import.meta.env.BASE_URL}assets/images/foto3.jpg`}
+                    src={`${import.meta.env.BASE_URL}assets/images/foto3.webp`}
                     alt="Suasana belajar bimbingan Mumtaz"
                     width="450"
                     height="600"
@@ -132,7 +132,7 @@ export default function AboutSection() {
                 </div>
                 <div className="about-visi-image-card group">
                   <img
-                    src={`${import.meta.env.BASE_URL}assets/images/foto12.jpg`}
+                    src={`${import.meta.env.BASE_URL}assets/images/foto12.webp`}
                     alt="Pendampingan belajar siswa secara interaktif"
                     width="450"
                     height="600"

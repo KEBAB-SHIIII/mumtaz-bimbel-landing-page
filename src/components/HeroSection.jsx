@@ -16,14 +16,14 @@ export default function HeroSection() {
         aria-hidden="true"
       >
         <defs>
-          <linearGradient id="heroHillGrad" x1="0.3" y1="0" x2="0.85" y2="1">
-            <stop offset="0%" stopColor="#93C5FD" stopOpacity="0.46" />
-            <stop offset="55%" stopColor="#BFDBFE" stopOpacity="0.3" />
-            <stop offset="100%" stopColor="#EFF6FF" stopOpacity="0.06" />
+          <linearGradient id="heroHillGrad" x1="0.25" y1="0" x2="0.88" y2="1">
+            <stop offset="0%" stopColor="#93C5FD" stopOpacity="0.56" />
+            <stop offset="55%" stopColor="#BFDBFE" stopOpacity="0.36" />
+            <stop offset="100%" stopColor="#DBEAFE" stopOpacity="0.14" />
           </linearGradient>
         </defs>
         <path
-          d="M590 700C615 510 735 305 975 215C1165 144 1345 182 1440 245V700H590Z"
+          d="M410 700C455 445 645 215 930 135C1155 72 1350 115 1440 190V700H410Z"
           fill="url(#heroHillGrad)"
         />
       </svg>
@@ -76,10 +76,11 @@ export default function HeroSection() {
               <img
                 src={`${import.meta.env.BASE_URL}assets/images/hero-students.webp`}
                 alt="Siswa-siswi berprestasi Bimbel Mumtaz Sampit"
-                width="1024"
-                height="664"
+                width="900"
+                height="584"
                 fetchPriority="high"
-                decoding="async"
+                loading="eager"
+                decoding="sync"
                 className="hero-students-img"
               />
             </div>

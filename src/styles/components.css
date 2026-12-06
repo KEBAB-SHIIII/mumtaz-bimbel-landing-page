@@ -471,9 +471,9 @@
 .hero-section-gradient {
   position: relative;
   background:
-    radial-gradient(62% 72% at 82% 38%, rgba(96, 165, 250, 0.36) 0%, rgba(191, 219, 254, 0.16) 52%, transparent 100%),
-    radial-gradient(50% 60% at 14% 18%, rgba(37, 99, 235, 0.18) 0%, transparent 72%),
-    linear-gradient(180deg, #C7E0FF 0%, #DFEEFF 38%, #F0F7FF 74%, #FFFFFF 100%);
+    radial-gradient(68% 78% at 78% 42%, rgba(96, 165, 250, 0.42) 0%, rgba(191, 219, 254, 0.22) 55%, transparent 100%),
+    radial-gradient(56% 66% at 16% 20%, rgba(37, 99, 235, 0.22) 0%, transparent 74%),
+    linear-gradient(180deg, #BCD8FF 0%, #D4E7FF 42%, #E8F2FF 80%, #FFFFFF 100%);
 }
 
 .section-blue-visimisi,
