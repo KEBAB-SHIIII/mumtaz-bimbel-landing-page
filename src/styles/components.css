@@ -433,7 +433,7 @@
 
   .hero-copy-col {
     grid-column: span 1 / span 1 !important;
-    padding-bottom: 4.5rem;
+    padding-bottom: 5.5rem;
   }
 
   .hero-students-col {
@@ -452,17 +452,15 @@
   }
 
   .hero-bottom-wave {
-    height: 52px;
+    height: 44px;
   }
-}
 
-#tentang-kami {
-  padding-top: 2rem !important;
-}
-
-@media (min-width: 640px) {
-  #tentang-kami {
-    padding-top: 2.5rem !important;
+  .hero-section-gradient {
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding-top: 7.5rem !important;
   }
 }
 
@@ -481,9 +479,9 @@
 .hero-section-gradient {
   position: relative;
   background:
-    radial-gradient(68% 78% at 78% 42%, rgba(96, 165, 250, 0.42) 0%, rgba(191, 219, 254, 0.22) 55%, transparent 100%),
+    radial-gradient(68% 78% at 78% 42%, rgba(96, 165, 250, 0.44) 0%, rgba(191, 219, 254, 0.24) 58%, transparent 100%),
     radial-gradient(56% 66% at 16% 20%, rgba(37, 99, 235, 0.22) 0%, transparent 74%),
-    linear-gradient(180deg, #BCD8FF 0%, #D4E7FF 42%, #E8F2FF 80%, #FFFFFF 100%);
+    linear-gradient(180deg, #B5D4FF 0%, #CEE4FF 48%, #DFEEFF 85%, #E6F0FF 100%);
 }
 
 .section-blue-visimisi,
