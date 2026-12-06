@@ -27,6 +27,12 @@ html {
   overflow-x: hidden;
   max-width: 100%;
   width: 100%;
+  scrollbar-width: none;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none;
 }
 
 @media (max-width: 639px) {
@@ -65,6 +71,7 @@ body {
   position: relative;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
+  scrollbar-width: none;
 }
 
 #root,
@@ -206,23 +213,6 @@ h4,
   .item-body-text {
     font-size: 1.1rem !important;
   }
-}
-
-::-webkit-scrollbar {
-  width: 7px;
-}
-
-::-webkit-scrollbar-track {
-  background: #F0F7FF;
-}
-
-::-webkit-scrollbar-thumb {
-  background: #DBEAFE;
-  border-radius: 999px;
-}
-
-::-webkit-scrollbar-thumb:hover {
-  background: #2563EB;
 }
 
 /* QA Missing Utility Classes Polyfill (Static Tailwind Bundle Supplement) */
@@ -472,16 +462,6 @@ h4,
 }
 
 @media (min-width: 768px) and (max-width: 1023px) {
-  .hero-main-title {
-    font-size: 2.75rem !important;
-    line-height: 1.15 !important;
-  }
-
-  .hero-subtitle-text {
-    font-size: 1.08rem !important;
-    line-height: 1.65 !important;
-  }
-
   .program-title {
     font-size: 1.25rem !important;
   }

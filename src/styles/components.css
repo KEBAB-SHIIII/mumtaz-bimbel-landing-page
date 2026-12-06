@@ -46,6 +46,12 @@
   transform: translateY(0);
 }
 
+.btn-sky:focus-visible,
+.btn-outline-modern:focus-visible {
+  outline: 3px solid #1D4ED8;
+  outline-offset: 2px;
+}
+
 .btn-outline-modern {
   display: inline-flex;
   align-items: center;
@@ -310,48 +316,169 @@
 /* Hero Headline Typography */
 .hero-main-title {
   font-family: 'Manrope', 'Inter', sans-serif !important;
-  font-size: 2.25rem !important;
-  line-height: 1.16 !important;
+  font-size: clamp(2.3rem, 1.95rem + 2vw, 4.45rem) !important;
+  line-height: 1.14 !important;
   font-weight: 800 !important;
   letter-spacing: -0.028em !important;
   color: #0B1F3B;
 }
 
 .hero-subtitle-text {
-  font-size: 1.05rem;
-  line-height: 1.68;
+  font-size: clamp(1.06rem, 0.96rem + 0.38vw, 1.4rem) !important;
+  line-height: 1.68 !important;
   max-width: 100%;
 }
 
+.hero-cta-btn {
+  font-size: clamp(0.98rem, 0.92rem + 0.22vw, 1.15rem) !important;
+  min-block-size: 44px;
+}
+
+.hero-section-wave-pad {
+  padding-bottom: 0 !important;
+}
+
+.hero-bg-hill {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.hero-bottom-wave {
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  width: 100%;
+  height: 44px;
+  pointer-events: none;
+  z-index: 20;
+}
+
+.hero-copy-col {
+  padding-bottom: 0.75rem;
+}
+
+.hero-students-col {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  align-self: end;
+}
+
+.hero-students-showcase {
+  position: relative;
+  width: 100%;
+  max-width: 440px;
+  margin-left: auto;
+  margin-right: auto;
+  pointer-events: none;
+  user-select: none;
+}
+
+.hero-students-img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 @media (min-width: 640px) {
-  .hero-main-title {
-    font-size: 3.25rem !important;
-    line-height: 1.15 !important;
+  .hero-bottom-wave {
+    height: 58px;
   }
 
-  .hero-subtitle-text {
-    font-size: 1.2rem;
-    line-height: 1.72;
+  .hero-students-showcase {
+    max-width: 500px;
+  }
+}
+
+@media (min-width: 768px) {
+  .hero-copy-col {
+    padding-bottom: 4.5rem;
+  }
+
+  .hero-students-col {
+    justify-content: flex-end;
+    overflow: visible;
+  }
+
+  .hero-students-showcase {
+    width: calc(100% + 2.5rem);
+    max-width: 520px;
+    margin-left: 0;
+    margin-right: -2.5rem;
+    flex-shrink: 0;
   }
 }
 
 @media (min-width: 1024px) {
-  .hero-main-title {
-    font-size: 4rem !important;
-    line-height: 1.13 !important;
-  }
-
-  .hero-subtitle-text {
-    font-size: 1.32rem !important;
-    line-height: 1.74 !important;
-    max-width: 96% !important;
+  .hero-title-line-1.hero-title-part {
+    display: block;
+    white-space: nowrap;
   }
 
   .hero-cta-btn {
-    font-size: 1.08rem !important;
-    padding: 0.95rem 2rem !important;
+    padding: 0.95rem 2.1rem !important;
     border-radius: 0.85rem !important;
   }
+
+  .hero-layout-grid {
+    grid-template-columns: minmax(0, 1.18fr) minmax(0, 0.82fr) !important;
+    gap: 0.75rem !important;
+    align-items: center;
+  }
+
+  .hero-copy-col {
+    grid-column: span 1 / span 1 !important;
+    padding-bottom: 6.25rem;
+  }
+
+  .hero-students-col {
+    grid-column: span 1 / span 1 !important;
+    align-self: end;
+    justify-content: flex-end;
+  }
+
+  .hero-students-showcase {
+    width: calc(100% + 6.5rem);
+    max-width: 640px;
+    margin-left: -2.5rem;
+    margin-right: -4rem;
+    transform: scale(1.07);
+    transform-origin: bottom center;
+  }
+
+  .hero-bottom-wave {
+    height: 76px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .hero-students-showcase {
+    width: calc(100% + 8rem);
+    max-width: 680px;
+    margin-left: -3.5rem;
+    margin-right: -4.5rem;
+    transform: scale(1.08);
+    transform-origin: bottom center;
+  }
+}
+
+/* Optimasi render section di bawah lipatan (below-the-fold) */
+#tentang-kami,
+#visi-misi,
+#testimoni,
+#program,
+#keunggulan,
+#galeri,
+#faq,
+#kontak,
+footer {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 720px;
 }
 
 /* Latar beranda & bagian halaman */

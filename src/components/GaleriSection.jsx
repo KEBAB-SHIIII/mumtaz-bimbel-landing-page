@@ -74,6 +74,7 @@ export default function GaleriSection() {
                 width={photo.width}
                 height={photo.height}
                 style={{ objectPosition: photo.objectPosition }}
+                decoding="async"
                 loading="lazy"
               />
               <figcaption>{photo.caption}</figcaption>
