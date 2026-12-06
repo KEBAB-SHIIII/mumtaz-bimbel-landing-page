@@ -415,7 +415,7 @@
 }
 
 @media (min-width: 1024px) {
-  .hero-title-line-1.hero-title-part {
+  .hero-title-line {
     display: block;
     white-space: nowrap;
   }
@@ -465,20 +465,6 @@
     transform: scale(1.08);
     transform-origin: bottom center;
   }
-}
-
-/* Optimasi render section di bawah lipatan (below-the-fold) */
-#tentang-kami,
-#visi-misi,
-#testimoni,
-#program,
-#keunggulan,
-#galeri,
-#faq,
-#kontak,
-footer {
-  content-visibility: auto;
-  contain-intrinsic-size: auto 720px;
 }
 
 /* Latar beranda & bagian halaman */

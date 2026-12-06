@@ -90,20 +90,21 @@
 }
 
 .hero-gradient-text {
-  background: linear-gradient(90deg, #1D4ED8 0%, #2563EB 40%, #0284C7 100%);
+  background: linear-gradient(90deg, #1D4ED8 0%, #2563EB 35%, #0284C7 68%, #2563EB 100%);
+  background-size: 220% auto;
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-}
-
-.hero-title-part {
-  display: inline-block;
-  opacity: 1;
-  transform: none;
+  animation: textGradientShift 4.5s ease-in-out infinite;
 }
 
 .hero-underline-svg path {
   stroke-dasharray: 200;
+  stroke-dashoffset: 200;
+  transition: stroke-dashoffset 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.25s;
+}
+
+.hero-item.hero-shown .hero-underline-svg path {
   stroke-dashoffset: 0;
 }
 

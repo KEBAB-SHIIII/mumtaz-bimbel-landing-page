@@ -32,28 +32,28 @@ export default function HeroSection() {
         <div className="tablet-12col-grid hero-layout-grid grid grid-cols-1 lg:grid-cols-12 gap-8 md:gap-6 lg:gap-6 items-center">
           <div className="md-col-span-6 lg:col-span-6 xl:col-span-6 hero-copy-col">
             <h1 className="hero-main-title hero-item">
-              <span className="hero-title-line-1 hero-title-part part-1 hero-gradient-text">
+              <span className="hero-title-line hero-gradient-text">
                 Privat Berkualitas,
               </span>{' '}
-              <span className="hero-title-part part-2 hero-gradient-text">
-                Dekat &amp;
-              </span>{' '}
-              <span className="hero-title-part part-3 relative inline-block hero-gradient-text">
-                Terpercaya!
-                <svg
-                  className="hero-underline-svg"
-                  viewBox="0 0 180 12"
-                  fill="none"
-                  xmlns="http://www.w3.org/2000/svg"
-                  aria-hidden="true"
-                >
-                  <path
-                    d="M4 9C52 3 128 3 176 8"
-                    stroke="#60A5FA"
-                    strokeWidth="4.5"
-                    strokeLinecap="round"
-                  />
-                </svg>
+              <span className="hero-title-line hero-gradient-text">
+                Dekat &amp;{' '}
+                <span className="relative inline-block hero-gradient-text">
+                  Terpercaya!
+                  <svg
+                    className="hero-underline-svg"
+                    viewBox="0 0 180 12"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M4 9C52 3 128 3 176 8"
+                      stroke="#60A5FA"
+                      strokeWidth="4.5"
+                      strokeLinecap="round"
+                    />
+                  </svg>
+                </span>
               </span>
             </h1>
 
