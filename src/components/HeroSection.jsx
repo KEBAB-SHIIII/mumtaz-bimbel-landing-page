@@ -75,16 +75,19 @@ export default function HeroSection() {
 
           <div className="hero-item delay-200 md-col-span-6 lg:col-span-6 xl:col-span-6 hero-students-col">
             <div className="hero-students-showcase">
-              <img
-                src={`${import.meta.env.BASE_URL}assets/images/hero-students.webp`}
-                alt="Siswa-siswi berprestasi Bimbel Mumtaz Sampit"
-                width="900"
-                height="584"
-                fetchPriority="high"
-                loading="eager"
-                decoding="sync"
-                className="hero-students-img"
-              />
+              <div className="hero-students-float">
+                <img
+                  src={`${import.meta.env.BASE_URL}assets/images/hero-students.webp`}
+                  alt="Siswa-siswi berprestasi Bimbel Mumtaz Sampit"
+                  width="900"
+                  height="584"
+                  fetchPriority="high"
+                  loading="eager"
+                  decoding="sync"
+                  className="hero-students-img"
+                />
+              </div>
+              <div className="hero-students-shadow" aria-hidden="true" />
             </div>
           </div>
         </div>
