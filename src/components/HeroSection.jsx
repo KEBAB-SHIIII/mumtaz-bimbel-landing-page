@@ -28,7 +28,7 @@ export default function HeroSection() {
         />
       </svg>
 
-      <div className="max-w-[1100px] mx-auto px-5 sm:px-8 relative z-10">
+      <div className="hero-inner-container max-w-[1100px] mx-auto px-5 sm:px-8 relative z-10">
         <div className="tablet-12col-grid hero-layout-grid grid grid-cols-1 lg:grid-cols-12 gap-8 md:gap-6 lg:gap-6 items-center">
           <div className="md-col-span-6 lg:col-span-6 xl:col-span-6 hero-copy-col">
             <h1 className="hero-main-title hero-item">
