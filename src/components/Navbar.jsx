@@ -32,6 +32,9 @@ export default function Navbar() {
   useEffect(() => {
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 15);
+      if (window.scrollY < 40 && !isNavClickScrolling.current) {
+        setActiveHref('#');
+      }
     };
 
     handleScroll();
@@ -46,7 +49,7 @@ export default function Navbar() {
 
     const spyObserver = new IntersectionObserver(
       (entries) => {
-        if (isNavClickScrolling.current) return;
+        if (isNavClickScrolling.current || window.scrollY < 40) return;
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
             const id = entry.target.getAttribute('id');

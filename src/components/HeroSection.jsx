@@ -30,7 +30,7 @@ export default function HeroSection() {
 
       <div className="hero-inner-container max-w-[1100px] mx-auto px-5 sm:px-8 relative z-10">
         <div className="tablet-12col-grid hero-layout-grid grid grid-cols-1 lg:grid-cols-12 gap-8 md:gap-6 lg:gap-6 items-center">
-          <div className="md-col-span-6 lg:col-span-6 xl:col-span-6 hero-copy-col">
+          <div className="md-col-span-6 lg:col-span-6 xl:col-span-6 hero-heading-slot">
             <h1 className="hero-main-title hero-item">
               <span className="hero-title-line hero-gradient-text">
                 Privat Berkualitas,
@@ -56,7 +56,9 @@ export default function HeroSection() {
                 </span>
               </span>
             </h1>
+          </div>
 
+          <div className="md-col-span-6 lg:col-span-6 xl:col-span-6 hero-body-slot">
             <p className="hero-subtitle-text hero-item delay-150 text-[#475569] mt-6 leading-relaxed">
               Layanan bimbingan belajar privat dan online terpercaya di Sampit. Dengan sistem guru datang langsung ke rumah <span className="whitespace-nowrap">(1-on-1)</span>, kami mendampingi siswa dari PAUD sampai SMA secara personal, ramah, dan terarah. Kami mendukung peningkatan prestasi akademik hingga kemampuan mengaji dengan metode yang menyenangkan.
             </p>
