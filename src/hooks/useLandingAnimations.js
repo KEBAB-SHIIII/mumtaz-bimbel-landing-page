@@ -106,7 +106,7 @@ export function useLandingAnimations() {
           }
         });
       },
-      { root: null, rootMargin: '-25px 0px -25px 0px', threshold: 0.06 }
+      { root: null, rootMargin: '-12px 0px -12px 0px', threshold: 0.01 }
     );
 
     const revealResetObserver = new IntersectionObserver(

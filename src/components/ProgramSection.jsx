@@ -15,9 +15,9 @@ export default function ProgramSection() {
           </p>
         </div>
 
-        <div className="program-top-grid grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-5">
+        <div className="program-top-grid reveal-element grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-5">
           {/* Card 1: Privat TK */}
-          <div className="reveal-left delay-75 md-col-span-2 lg:col-span-2">
+          <div className="md-col-span-2 lg:col-span-2">
             <article className="program-card">
               <svg className="program-card-bg-decor" viewBox="0 0 360 165" fill="none" aria-hidden="true">
                 {/* Soft right blob */}
@@ -54,7 +54,7 @@ export default function ProgramSection() {
           </div>
 
           {/* Card 2: Privat SD */}
-          <div className="reveal-element delay-150 md-col-span-2 lg:col-span-2">
+          <div className="md-col-span-2 lg:col-span-2">
             <article className="program-card">
               <svg className="program-card-bg-decor" viewBox="0 0 360 165" fill="none" aria-hidden="true">
                 <path d="M225 0H360V165H195C180 120 205 55 225 0Z" fill="#DCEBFF" opacity="0.7" />
@@ -89,7 +89,7 @@ export default function ProgramSection() {
           </div>
 
           {/* Card 3: Privat SMP */}
-          <div className="reveal-right delay-200 md-col-span-2 lg:col-span-2">
+          <div className="md-col-span-2 lg:col-span-2">
             <article className="program-card">
               <svg className="program-card-bg-decor" viewBox="0 0 360 165" fill="none" aria-hidden="true">
                 <path d="M225 0H360V165H195C180 120 205 55 225 0Z" fill="#DCEBFF" opacity="0.7" />
@@ -127,7 +127,7 @@ export default function ProgramSection() {
           </div>
 
           {/* Card 4: Privat SMA */}
-          <div className="reveal-left delay-150 md-col-span-3 lg:col-span-3">
+          <div className="md-col-span-3 lg:col-span-3">
             <article className="program-card">
               <svg className="program-card-bg-decor" viewBox="0 0 540 170" fill="none" aria-hidden="true">
                 <path d="M350 0H540V170H310C295 118 325 52 350 0Z" fill="#DCEBFF" opacity="0.72" />
@@ -169,7 +169,7 @@ export default function ProgramSection() {
           </div>
 
           {/* Card 5: Privat Mengaji */}
-          <div className="reveal-right delay-250 sm:col-span-2 md-col-span-3 lg:col-span-3">
+          <div className="sm:col-span-2 md-col-span-3 lg:col-span-3">
             <article className="program-card">
               <svg className="program-card-bg-decor" viewBox="0 0 540 170" fill="none" aria-hidden="true">
                 <path d="M350 0H540V170H310C295 118 325 52 350 0Z" fill="#DCEBFF" opacity="0.72" />

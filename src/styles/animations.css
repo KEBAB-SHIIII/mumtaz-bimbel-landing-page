@@ -245,12 +245,17 @@
 
 .js-ready .reveal-element:not(.is-revealed):not([data-revealed="true"]) {
   opacity: 0;
-  transform: translateY(18px);
+  transform: translate3d(0, 16px, 0);
 }
 
 .js-ready .reveal-element.from-top:not(.is-revealed):not([data-revealed="true"]) {
   opacity: 0;
-  transform: translateY(-18px);
+  transform: translate3d(0, -16px, 0);
+}
+
+.program-top-grid.reveal-element {
+  will-change: opacity, transform;
+  backface-visibility: hidden;
 }
 
 .js-ready .reveal-left:not(.is-revealed):not([data-revealed="true"]) {
@@ -276,10 +281,13 @@
 /* Cegah elemen terdorong horizontal di layar mobile/tablet (< 768px) */
 @media (max-width: 767px) {
   .js-ready .reveal-left:not(.is-revealed):not([data-revealed="true"]),
+  .js-ready .reveal-right:not(.is-revealed):not([data-revealed="true"]) {
+    transform: translate3d(0, 16px, 0) !important;
+  }
+
   .js-ready .reveal-left.from-top:not(.is-revealed):not([data-revealed="true"]),
-  .js-ready .reveal-right:not(.is-revealed):not([data-revealed="true"]),
   .js-ready .reveal-right.from-top:not(.is-revealed):not([data-revealed="true"]) {
-    transform: translateY(16px) !important;
+    transform: translate3d(0, -16px, 0) !important;
   }
 }
 
