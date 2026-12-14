@@ -20,8 +20,7 @@ const QUICK_REPLIES = [
   'Program les privat apa saja yang tersedia?',
   'Bagaimana cara daftar dan sistem pembayarannya?',
   'Berapa durasi 1 sesi dan jam operasionalnya?',
-  'Cara cek perkembangan anak di Portal Orang Tua',
-  'Apakah bisa ganti tutor jika kurang cocok?',
+  'Bagaimana cara menghubungi Admin Bimbel Mumtaz?',
 ];
 
 function loadChatHistory() {
@@ -140,11 +139,14 @@ export default function ChatbotWidget() {
   const [messages, setMessages] = useState(loadChatHistory);
   const [input, setInput] = useState('');
   const [isLoading, setIsLoading] = useState(false);
+  const [mobilePopupStyle, setMobilePopupStyle] = useState(undefined);
 
   const messagesContainerRef = useRef(null);
+  const dialogRef = useRef(null);
   const textareaRef = useRef(null);
   const launcherRef = useRef(null);
   const requestAbortRef = useRef(null);
+  const wasOpenRef = useRef(false);
   const msgCounterRef = useRef(1);
 
   const nextId = (prefix) => {
@@ -166,17 +168,24 @@ export default function ChatbotWidget() {
     }
   }, [messages, isLoading, isOpen]);
 
-  // Tutup popup dengan tombol Escape & tutup pill memanjang saat klik di luar
+  // Pindahkan fokus ke dialog saat dibuka, kembalikan ke launcher setelah dialog ditutup, dan dukung Escape
   useEffect(() => {
-    if (!isOpen) return;
-    const handleKeyDown = (e) => {
-      if (e.key === 'Escape') {
-        setIsOpen(false);
-        launcherRef.current?.focus();
-      }
-    };
-    document.addEventListener('keydown', handleKeyDown);
-    return () => document.removeEventListener('keydown', handleKeyDown);
+    if (isOpen) {
+      wasOpenRef.current = true;
+      dialogRef.current?.focus({ preventScroll: true });
+      const handleKeyDown = (e) => {
+        if (e.key === 'Escape') {
+          setIsOpen(false);
+        }
+      };
+      document.addEventListener('keydown', handleKeyDown);
+      return () => document.removeEventListener('keydown', handleKeyDown);
+    }
+
+    if (wasOpenRef.current) {
+      wasOpenRef.current = false;
+      launcherRef.current?.focus({ preventScroll: true });
+    }
   }, [isOpen]);
 
   useEffect(() => {
@@ -210,12 +219,18 @@ export default function ChatbotWidget() {
     };
   }, []);
 
-  // Sesuaikan tinggi textarea secara otomatis (1–4 baris)
+  // Fallback auto-height JS hanya jika browser belum mendukung CSS field-sizing: content
   useEffect(() => {
     const el = textareaRef.current;
     if (!el) return;
+    if (typeof CSS !== 'undefined' && CSS.supports?.('field-sizing', 'content')) {
+      el.style.height = '';
+      el.style.overflowY = el.scrollHeight > 96 ? 'auto' : 'hidden';
+      return;
+    }
     el.style.height = 'auto';
     el.style.height = `${Math.min(el.scrollHeight, 96)}px`;
+    el.style.overflowY = el.scrollHeight > 96 ? 'auto' : 'hidden';
   }, [input, isOpen]);
 
   const triggerAssistantReply = async (promptText) => {
@@ -309,8 +324,12 @@ export default function ChatbotWidget() {
   };
 
   const handleTextareaKeyDown = (e) => {
-    if (e.key === 'Enter' && !e.shiftKey && !e.nativeEvent.isComposing) {
+    if (e.key === 'Enter' && !e.shiftKey) {
       e.preventDefault();
+      // Tangani IME di Chrome/Firefox dan bug urutan event Safari (keyCode 229)
+      if (e.nativeEvent.isComposing || e.nativeEvent.keyCode === 229) {
+        return;
+      }
       handleSend(input);
     }
   };
@@ -328,7 +347,6 @@ export default function ChatbotWidget() {
 
   const handleClose = () => {
     setIsOpen(false);
-    launcherRef.current?.focus();
   };
 
   const lastUserMessage = [...messages].reverse().find((m) => m.role === 'user');
@@ -351,6 +369,65 @@ export default function ChatbotWidget() {
     }
   };
 
+  // Sesuaikan posisi & tinggi popup terhadap visualViewport pada iOS/mobile saat keyboard aktif
+  useEffect(() => {
+    if (!isOpen || typeof window === 'undefined') {
+      setMobilePopupStyle(undefined);
+      return;
+    }
+
+    const updateViewportLayout = () => {
+      if (window.innerWidth >= 640) {
+        setMobilePopupStyle(undefined);
+        return;
+      }
+
+      const vv = window.visualViewport;
+      const vpWidth = vv ? vv.width : window.innerWidth;
+      const vpHeight = vv ? vv.height : window.innerHeight;
+      const vpTop = vv ? vv.offsetTop : 0;
+      const vpLeft = vv ? vv.offsetLeft : 0;
+      const isKeyboardOpen = vv ? vv.height < window.innerHeight - 100 : false;
+
+      const availableHeight = Math.max(240, Math.floor(vpHeight - 16));
+      const targetHeight = isKeyboardOpen
+        ? availableHeight
+        : Math.min(Math.round(vpHeight * 0.78), availableHeight);
+      const bottomGap = isKeyboardOpen ? 8 : 12;
+      const topPos = Math.max(
+        Math.round(vpTop + 8),
+        Math.round(vpTop + vpHeight - targetHeight - bottomGap)
+      );
+
+      setMobilePopupStyle({
+        left: `${Math.round(vpLeft + 10)}px`,
+        right: 'auto',
+        width: `${Math.max(260, Math.round(vpWidth - 20))}px`,
+        height: `${targetHeight}px`,
+        maxHeight: `${availableHeight}px`,
+        top: `${topPos}px`,
+        bottom: 'auto',
+      });
+
+      if (isKeyboardOpen && messagesContainerRef.current) {
+        messagesContainerRef.current.scrollTop =
+          messagesContainerRef.current.scrollHeight;
+      }
+    };
+
+    updateViewportLayout();
+    const vv = window.visualViewport;
+    window.addEventListener('resize', updateViewportLayout);
+    vv?.addEventListener('resize', updateViewportLayout);
+    vv?.addEventListener('scroll', updateViewportLayout);
+
+    return () => {
+      window.removeEventListener('resize', updateViewportLayout);
+      vv?.removeEventListener('resize', updateViewportLayout);
+      vv?.removeEventListener('scroll', updateViewportLayout);
+    };
+  }, [isOpen]);
+
   const isSendDisabled =
     isLoading || input.trim().length === 0 || input.length > MAX_MESSAGE_LENGTH;
 
@@ -359,11 +436,14 @@ export default function ChatbotWidget() {
       {/* Popup Percakapan */}
       {isOpen && (
         <section
+          ref={dialogRef}
           id="mumtaz-chatbot-dialog"
           className="chatbot-popup"
+          style={mobilePopupStyle}
           role="dialog"
-          aria-label="Asisten Bimbel Mumtaz"
+          aria-labelledby="mumtaz-chatbot-title"
           aria-modal="false"
+          tabIndex={-1}
         >
           {/* Header */}
           <header className="chatbot-header">
@@ -377,7 +457,7 @@ export default function ChatbotWidget() {
                   decoding="async"
                 />
               </div>
-              <h2 className="chatbot-title">Asisten Bimbel Mumtaz</h2>
+              <h2 id="mumtaz-chatbot-title" className="chatbot-title">Asisten Bimbel Mumtaz</h2>
             </div>
 
             <div className="chatbot-header-actions">
@@ -410,14 +490,14 @@ export default function ChatbotWidget() {
           </header>
 
           {/* Area Percakapan */}
-          <div
-            ref={messagesContainerRef}
-            className="chatbot-messages"
-            role="log"
-            aria-live="polite"
-            aria-relevant="additions"
-          >
-            {messages.map((msg) => {
+          <div ref={messagesContainerRef} className="chatbot-messages">
+            <div
+              className="chatbot-msg-stream"
+              role="log"
+              aria-live="polite"
+              aria-relevant="additions"
+            >
+              {messages.map((msg) => {
               const isUser = msg.role === 'user';
               return (
                 <React.Fragment key={msg.id}>
@@ -528,15 +608,16 @@ export default function ChatbotWidget() {
                 </React.Fragment>
               );
             })}
+            </div>
 
-            {/* Indikator Mengetik */}
+            {/* Indikator Mengetik (status terpisah agar tidak membanjiri live log) */}
             {isLoading && (
-              <div className="chatbot-msg-row is-assistant">
+              <div className="chatbot-msg-row is-assistant" role="status" aria-label="Asisten sedang mengetik">
                 <div className="chatbot-bubble-wrap is-assistant">
                   <div className="chatbot-msg-avatar" aria-hidden="true">
                     <ChatbotLogoIcon size={14} />
                   </div>
-                  <div className="chatbot-typing-bubble" aria-label="Asisten sedang mengetik">
+                  <div className="chatbot-typing-bubble">
                     <span className="chatbot-typing-dots" aria-hidden="true">
                       <span />
                       <span />
@@ -552,8 +633,12 @@ export default function ChatbotWidget() {
           {/* Kolom Input & Tombol Kirim */}
           <form className="chatbot-footer" onSubmit={handleFormSubmit}>
             <div className="chatbot-input-box">
+              <label htmlFor="mumtaz-chat-input" className="chatbot-sr-only">
+                Tulis pertanyaan untuk Asisten Bimbel Mumtaz
+              </label>
               <textarea
                 ref={textareaRef}
+                id="mumtaz-chat-input"
                 className="chatbot-textarea"
                 rows={1}
                 maxLength={MAX_MESSAGE_LENGTH}
@@ -561,7 +646,6 @@ export default function ChatbotWidget() {
                 onChange={(e) => setInput(e.target.value.slice(0, MAX_MESSAGE_LENGTH))}
                 onKeyDown={handleTextareaKeyDown}
                 placeholder="Tanyakan program, pendaftaran, jadwal, atau Portal Orang Tua..."
-                aria-label="Tulis pertanyaan untuk Asisten Bimbel Mumtaz"
               />
               <div className="chatbot-input-bar">
                 <span

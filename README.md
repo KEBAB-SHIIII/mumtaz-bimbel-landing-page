@@ -10,8 +10,8 @@ Implementasi antarmuka web profil, pendaftaran les privat guru datang ke rumah, 
 2. Hook [`useLandingAnimations.js`](./src/hooks/useLandingAnimations.js) menginisialisasi `IntersectionObserver` untuk menjalankan animasi kemunculan dua arah (`bidirectional scroll reveal`) serta penghitung angka statistik pada bagian Tentang Kami.
 3. Pengunjung meninjau testimoni wali murid di [`TestimoniSection.jsx`](./src/components/TestimoniSection.jsx), lima kartu program pada [`ProgramSection.jsx`](./src/components/ProgramSection.jsx), empat poin keunggulan pada [`KeunggulanSection.jsx`](./src/components/KeunggulanSection.jsx), dokumentasi kegiatan pada [`GaleriSection.jsx`](./src/components/GaleriSection.jsx), dan daftar pertanyaan umum pada [`FaqSection.jsx`](./src/components/FaqSection.jsx).
 4. Pada [`KontakSection.jsx`](./src/components/KontakSection.jsx), orang tua memilih program lalu mengisi nama, alamat rumah, dan catatan jadwal untuk mengirim formulir pendaftaran langsung ke WhatsApp Admin (`wa.me/6287742486612`).
-5. Di pojok kanan bawah tersedia dua tombol mengambang yang tidak saling bertabrakan: tombol cepat WhatsApp pada [`FloatingWhatsApp.jsx`](./src/components/FloatingWhatsApp.jsx) dan widget Asisten AI pada [`ChatbotWidget.jsx`](./src/components/ChatbotWidget.jsx).
-6. Chatbot mengirim pertanyaan (input bebas 1–500 karakter maupun 5 Quick Reply yang tetap dapat dipilih ulang) secara *stateless* ke endpoint `POST /v1/assistant/ask` melalui [`src/services/assistantApi.js`](./src/services/assistantApi.js) dengan timeout `25 detik`, merender tombol CTA dinamis (`action_label` & `action_url`), menyediakan fallback WhatsApp saat error, serta menyimpan riwayat chat di `sessionStorage` (`mumtaz_assistant_chat_history`) dengan tombol `Reset`.
+5. Di pojok kanan bawah tersedia tombol mengambang widget Asisten AI pada [`ChatbotWidget.jsx`](./src/components/ChatbotWidget.jsx).
+6. Chatbot mengirim pertanyaan (input bebas 1–500 karakter maupun 4 Quick Reply yang tetap dapat dipilih ulang) secara *stateless* ke endpoint `POST /v1/assistant/ask` melalui [`src/services/assistantApi.js`](./src/services/assistantApi.js) dengan timeout `25 detik`, merender tombol CTA dinamis (`action_label` & `action_url`), menyediakan fallback WhatsApp saat error, serta menyimpan riwayat chat di `sessionStorage` (`mumtaz_assistant_chat_history`) dengan tombol `Reset`.
 
 ## Struktur direktori
 
@@ -35,7 +35,6 @@ bimbel-mumtaz-react/
 │   │   ├── FaqSection.jsx
 │   │   ├── KontakSection.jsx
 │   │   ├── Footer.jsx
-│   │   ├── FloatingWhatsApp.jsx
 │   │   └── ChatbotWidget.jsx
 │   ├── hooks/
 │   │   └── useLandingAnimations.js
