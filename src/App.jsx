@@ -10,6 +10,7 @@ import FaqSection from './components/FaqSection';
 import KontakSection from './components/KontakSection';
 import Footer from './components/Footer';
 import FloatingWhatsApp from './components/FloatingWhatsApp';
+import ChatbotWidget from './components/ChatbotWidget';
 import { useLandingAnimations } from './hooks/useLandingAnimations';
 
 export default function App() {
@@ -31,6 +32,7 @@ export default function App() {
       </main>
       <Footer />
       <FloatingWhatsApp />
+      <ChatbotWidget />
     </div>
   );
 }
